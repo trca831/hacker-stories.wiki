@@ -31,48 +31,48 @@ Lesson 1.5
 * 20. Fragments
 
 Lesson 1.6
-21. Reusable Components
-22. Component Composition
-23. Imperative React
-24. Inline Handlers
+* 21. Reusable Components
+* 22. Component Composition
+* 23. Imperative React
+* 24. Inline Handlers
 
 Lesson 1.7
-25. Asynchronous Data
-26. Conditional Rendering
-27. Advanced State
-28. Impossible State
+* 25. Asynchronous Data
+* 26. Conditional Rendering
+* 27. Advanced State
+* 28. Impossible State
 
 Lesson 1.8
-29. Data Fetching
-30. Data Re-Fetching
-31. Memoized Handlers
-32. Explicit Data Fetching
+* 29. Data Fetching
+* 30. Data Re-Fetching
+* 31. Memoized Handlers
+* 32. Explicit Data Fetching
 
 Lesson 1.9
-33. Third-Party Libraries
-34. Async/Await
-35. Forms
+* 33. Third-Party Libraries
+* 34. Async/Await
+* 35. Forms
 
 Lesson 2.1
-#. React Router (Not in Textbook)
-36. Class Components
-37. Class Components: State
-38. Imperative React
+* #. React Router (Not in Textbook)
+* 36. Class Components
+* 37. Class Components: State
+* 38. Imperative React
 
 Lesson 3.1
-39. React Styling > CSS
-40. React Styling > CSS Modules
-41. React Styling > Styled Components
-42. React Styling > SVG
+* 39. React Styling > CSS
+* 40. React Styling > CSS Modules
+* 41. React Styling > Styled Components
+* 42. React Styling > SVG
 
 Lesson 4.1
-43. React Maintenance > Performance
-44. React Maintenance > TypeScript
-45. React Maintenance > Testing
-46. React Maintenance > Project Structure
+* 43. React Maintenance > Performance
+* 44. React Maintenance > TypeScript
+* 45. React Maintenance > Testing
+* 46. React Maintenance > Project Structure
 
 Lesson 5.1
-47. React Real World > Sorting
-48. React Real World > Reverse Sort
-49. React Real World > Remember Searches
-50. React Real World > Paginated Fetch
+* 47. React Real World > Sorting
+* 48. React Real World > Reverse Sort
+* 49. React Real World > Remember Searches
+* 50. React Real World > Paginated Fetch
