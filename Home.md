@@ -9,26 +9,26 @@ Lesson 1.1
 6. Lists in React
 
 Lesson 1.2
-7. Meet another React Component
-8. React Component Instantiation 
-9. React DOM
-10. Component Definition
+* 7. Meet another React Component
+* 8. React Component Instantiation 
+* 9. React DOM
+* 10. Component Definition
 
 Lesson 1.3
-11. Handler Functions
-12. React Props
-13. React State
-14. Callback Handlers
+* 11. Handler Functions
+* 12. React Props
+* 13. React State
+* 14. Callback Handlers
 
 Lesson 1.4
-15. Lifting State
-16. Controlled Components
-17. Props Handling
+* 15. Lifting State
+* 16. Controlled Components
+* 17. Props Handling
 
 Lesson 1.5
-18. Side-Effects
-19. Custom Hooks
-20. Fragments
+* 18. Side-Effects
+* 19. Custom Hooks
+* 20. Fragments
 
 Lesson 1.6
 21. Reusable Components
